@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.22.1
+
+- Wi-Fi fixes itself: a handheld that joins without an address, or drops off, reconnects by itself. Updates from Settings, with full notes.
+
 ## 2026.12.22
 
 The first crqt OS for the Anbernic RG34XXSP.
