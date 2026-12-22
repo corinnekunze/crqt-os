@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.22.3
+
+- Wi-Fi fixes itself: a handheld that joins without an address, or drops off, reconnects by itself. Updates from Settings, with full notes.
+
 ## 2026.12.22.2
 
 - Wi-Fi fixes itself: a handheld that joins without an address, or drops off, reconnects by itself. Updates from Settings, with full notes.
