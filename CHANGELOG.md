@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.22.5
+
+- Wi-Fi that always comes back: if the Wi-Fi chip doesn't show up at startup, the handheld finds it again by itself (no more power cycling). Repairs its storage at startup after a flat battery or reset, so Home always appears.
+
 ## 2026.12.22.4
 
 - Wi-Fi fixes itself: a handheld that joins without an address, or drops off, reconnects by itself. Restarts properly after an update. Updates from Settings, with full notes.
