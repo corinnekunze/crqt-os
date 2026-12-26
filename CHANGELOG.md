@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.25.2
+
+- Keeps a log of what happened and when, such as Wi-Fi dropouts and crashes, so problems can be tracked down afterwards.
+
 ## 2026.12.25.1
 
 - Turns itself off after 30 minutes with the lid closed (not while charging), so it isn't flat the next morning. Closing the lid now pauses every game, Jukebox Rush included.
