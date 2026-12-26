@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.25.1
+
+- Turns itself off after 30 minutes with the lid closed (not while charging), so it isn't flat the next morning. Closing the lid now pauses every game, Jukebox Rush included.
+
 ## 2026.12.22.5
 
 - Wi-Fi that always comes back: if the Wi-Fi chip doesn't show up at startup, the handheld finds it again by itself (no more power cycling). Repairs its storage at startup after a flat battery or reset, so Home always appears.
