@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.26.2
+
+- Settings shows the battery percentage.
+
 ## 2026.12.26.1
 
 - Fixes Wi-Fi that connected but never got an address after starting up, which also stopped updates and Wi-Fi play until it recovered.
