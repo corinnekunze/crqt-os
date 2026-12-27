@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.26.1
+
+- Fixes Wi-Fi that connected but never got an address after starting up, which also stopped updates and Wi-Fi play until it recovered.
+
 ## 2026.12.25.2
 
 - Keeps a log of what happened and when, such as Wi-Fi dropouts and crashes, so problems can be tracked down afterwards.
